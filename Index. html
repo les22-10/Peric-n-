@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La planta Pericón</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f7e9;
+    color: #29432a;
+}
+header {
+    background: linear-gradient(120deg, #245b32, #8caf43);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 18px;
+}
+nav {
+    background: #315f37;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 950px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #0002;
+}
+h2 {
+    color: #43833c;
+    border-bottom: 2px solid #d6e6b6;
+    padding-bottom: 8px;
+}
+ul {
+    line-height: 1.8;
+}
+.destacado {
+    background: #edf6df;
+    padding: 15px;
+    border-left: 5px solid #79a83e;
+    border-radius: 6px;
+}
+footer {
+    background: #245b32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌼 LA PLANTA PERICÓN 🌼</h1>
+    <p>Conociendo, valorando y conservando
+    nuestras plantas medicinales.</p>
+    <p><i>Tagetes lucida Cav.</i></p>
+</header>
+
+<nav>
+    <a href="#caracteristicas">Características</a>
+    <a href="#taxonomia">Taxonomía</a>
+    <a href="#habitat">Hábitat</a>
+    <a href="#ecologia">Ecología</a>
+    <a href="#medicinal">Usos medicinales</a>
+    <a href="#tonico">Tónico botánico</a>
+</nav>
+
+<section id="caracteristicas">
+    <h2>1. Características técnicas</h2>
+    <p>
+    El pericón es una planta herbácea aromática y perenne.
+    Se caracteriza por sus flores amarillas y su agradable
+    aroma parecido al anís.
+    </p>
+    <ul>
+        <li>Nombre común: Pericón.</li>
+        <li>Nombre científico: Tagetes lucida Cav.</li>
+        <li>Altura: aproximadamente de 30 a 80 centímetros.</li>
+        <li>Hojas: verdes, alargadas y aromáticas.</li>
+        <li>Flores: pequeñas y de color amarillo.</li>
+        <li>Floración: principalmente en verano y otoño.</li>
+        <li>Tipo de planta: herbácea perenne.</li>
+    </ul>
+</section>
+
+<section id="taxonomia">
+    <h2>2. Clasificación taxonómica</h2>
+    <ul>
+        <li>Reino: Plantae.</li>
+        <li>División: Tracheophyta.</li>
+        <li>Clase: Magnoliopsida.</li>
+        <li>Orden: Asterales.</li>
+        <li>Familia: Asteraceae.</li>
+        <li>Género: Tagetes.</li>
+        <li>Especie: Tagetes lucida.</li>
+    </ul>
+</section>
+
+<section id="habitat">
+    <h2>3. Hábitat y distribución</h2>
+    <p>
+    El pericón crece principalmente en regiones de clima
+    templado y subtropical. Se encuentra en pastizales,
+    bosques de encino, bosques de pino y encino, así como
+    en terrenos abiertos y vegetación secundaria.
+    </p>
+    <p>
+    Puede desarrollarse en lugares con buena iluminación
+    y suelos con diferentes características.
+    </p>
+</section>
+
+<section>
+    <h2>4. Distribución geográfica</h2>
+    <p>
+    Es una especie nativa de México y se encuentra también
+    en otros países de Centroamérica, como Guatemala,
+    Honduras y El Salvador.
+    </p>
+    <p>
+    En México está presente en diferentes regiones del
+    norte, centro y sur del territorio nacional.
+    </p>
+</section>
+
+<section id="ecologia">
+    <h2>5. Importancia ecológica</h2>
+    <p>
+    El pericón tiene importancia para el equilibrio de
+    los ecosistemas.
+    </p>
+    <ul>
+        <li>Sus flores proporcionan néctar y polen.</li>
+        <li>Contribuye a la alimentación de insectos polinizadores.</li>
+        <li>Forma parte de la diversidad vegetal.</li>
+        <li>Ayuda a mantener las relaciones entre plantas e insectos.</li>
+        <li>Contribuye a la conservación de la flora nativa.</li>
+    </ul>
+</section>
+
+<section id="medicinal">
+    <h2>6. Usos medicinales tradicionales</h2>
+    <p>
+    En la medicina tradicional mexicana, el pericón
+    se ha utilizado para diferentes malestares.
+    </p>
+    <ul>
+        <li>Malestares estomacales.</li>
+        <li>Cólicos y molestias digestivas.</li>
+        <li>Dolores corporales.</li>
+        <li>Como planta aromática en preparaciones tradicionales.</li>
+    </ul>
+    <div class="destacado">
+        <strong>Importante:</strong> Estos son usos tradicionales
+        y no significan que exista una cura comprobada.
+        No se debe consumir ni preparar un remedio medicinal
+        sin orientación de un profesional de la salud.
+    </div>
+</section>
+
+<section>
+    <h2>7. Uso ornamental</h2>
+    <p>
+    El pericón también se utiliza como planta ornamental
+    debido a sus pequeñas flores amarillas, su follaje
+    verde y su agradable aroma.
+    </p>
+    <ul>
+        <li>Decoración de jardines.</li>
+        <li>Adorno de espacios naturales.</li>
+        <li>Jardines para atraer polinizadores.</li>
+        <li>Decoraciones tradicionales y culturales.</li>
+    </ul>
+</section>
+
+<section id="tonico">
+    <h2>8. Presentación del tónico botánico</h2>
+    <p>
+    El tónico botánico de pericón es una propuesta de
+    presentación de un producto herbolario escolar,
+    inspirado en el conocimiento tradicional de esta planta.
+    </p>
+    <div class="destacado">
+        <h3>🌿 TÓNICO BOTÁNICO DE PERICÓN</h3>
+        <p><strong>Nombre:</strong> Esencia natural de Pericón.</p>
+        <p><strong>Ingrediente botánico representativo:</strong>
+        Pericón (Tagetes lucida).</p>
+        <p><strong>Presentación:</strong> Envase demostrativo
+        con etiqueta informativa.</p>
+        <p><strong>Identidad:</strong> Producto escolar de
+        valoración de las plantas tradicionales.</p>
+        <p><strong>Objetivo:</strong> Promover el conocimiento
+        de la herbolaria mexicana y el cuidado de la biodiversidad.</p>
+    </div>
+    <p>
+    Esta presentación es únicamente ilustrativa y no está
+    validada para uso medicinal, consumo o aplicación sobre
+    la piel.
+    </p>
+</section>
+
+<section>
+    <h2>9. Conservemos nuestras plantas</h2>
+    <p>
+    Las plantas medicinales forman parte de nuestra cultura,
+    naturaleza y biodiversidad. El pericón es un ejemplo
+    de la riqueza vegetal de México.
+    </p>
+    <ul>
+        <li>Evitemos arrancar plantas innecesariamente.</li>
+        <li>Protejamos sus hábitats naturales.</li>
+        <li>Promovamos el cultivo responsable.</li>
+        <li>Cuidemos a los insectos polinizadores.</li>
+        <li>Compartamos el conocimiento sobre nuestras plantas.</li>
+    </ul>
+    <div class="destacado">
+        <h3>¡Conservar nuestras plantas es proteger
+        nuestra riqueza natural!</h3>
+        <p>
+        Cuidemos el pericón y todas las especies que forman
+        parte de nuestros ecosistemas.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <h2 style="color:white;">🌱 CONOCE, VALORA Y CONSERVA 🌱</h2>
+    <p>Proyecto escolar de investigación botánica</p>
+    <p>Planta: Pericón (Tagetes lucida Cav.)</p>
+</footer>
+
+</body>
+</html>
